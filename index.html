@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yummy</title>
+
+    <link rel="shortcut icon" href="./images/logo.png" type="image/x-icon" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <!-- sidebar -->
+    <div class="sidebar" id="sidebar">
+      <div
+        class="sidebar-content vh-100 d-flex flex-column justify-content-between"
+      >
+        <div class="menu">
+          <ul class="list-unstyled ms-4 mt-4">
+            <li data-target="searchSection">Search</li>
+            <li data-target="categoriesSection" class="py-3">Categories</li>
+            <li data-target="areaSection">Area</li>
+            <li data-target="ingredientsSection" class="py-3">Ingredients</li>
+            <li data-target="contactSection">Contact Us</li>
+          </ul>
+        </div>
+
+        <div class="sidebar-footer ms-4">
+          <div class="social">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-solid fa-globe"></i>
+          </div>
+          <div class="para mb-5">
+            <p>
+              Copyright Â© 2019 All Rights <br />
+              Reserved.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="nav-header vh-100 d-flex flex-column justify-content-between align-items-center py-4 text-center px-2"
+      >
+        <img src="./images/logo.png" class="" alt="yummy-image" />
+
+        <div id="toggleBtn" class="toggle-btn">
+          <i class="fa-solid fa-bars open-icon"></i>
+          <i class="fa-solid fa-xmark close-icon d-none"></i>
+        </div>
+        <div class="nav-bottom d-flex flex-column align-items-center">
+          <i class="fa-solid fa-globe"></i>
+          <i class="fa-solid fa-share-nodes mt-2"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- sections -->
+
+    <!-- meals section -->
+    <section id="mealsSection" class="section">
+      <div class="container py-4">
+        <div class="row g-3" id="mealsContainer">
+
+          <div class="meal-card" data-id="123"></div>
+          <div class="spinner">
+            <div class="double-bounce1"></div>
+            <div class="double-bounce2"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- search section -->
+    <section id="searchSection" class="section d-none">
+      <div class="container p-5">
+        <div class="row">
+          <div class="col-md-6">
+            <input
+              id="searchName"
+              class="form-control bg-transparent text-white"
+              placeholder="Search by Name"
+              type="text"
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              id="searchFirstLetter"
+              class="form-control bg-transparent text-white"
+              placeholder="Search by First Letter"
+              type="text"
+            />
+          </div>
+        </div>
+
+        <div class="row g-3 mt-5" id="searchResults">
+        <div class="spinner">
+          <div class="double-bounce1"></div>
+          <div class="double-bounce2"></div>
+        </div>
+      </div>
+      </div>
+
+      
+    </section>
+
+    <!-- categories section -->
+    <section id="categoriesSection" class="section d-none">
+      <div class="container py-4">
+        <div class="row g-3" id="categoriesContainer">
+
+          <div class="spinner">
+            <div class="double-bounce1"></div>
+            <div class="double-bounce2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- area section -->
+    <section id="areaSection" class="section d-none">
+      <div class="container py-4">
+        <div class="row g-5" id="areaContainer">
+          <div class="spinner">
+            <div class="double-bounce1"></div>
+            <div class="double-bounce2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ingredients section -->
+    <section id="ingredientsSection" class="section d-none">
+      <div class="container py-4">
+        <div class="row g-3" id="ingredientsContainer">
+          <div class="spinner">
+            <div class="double-bounce1"></div>
+            <div class="double-bounce2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact section -->
+    <section id="contactSection" class="section d-none">
+      <div class="container py-4 d-flex flex-column align-items-center">
+        <div class="row gy-3 mt-5">
+          <div class="col-md-6">
+            <input
+              id="contactName"
+              class="form-control "
+              placeholder="Enter Your Name"
+              type="text"
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              id="contactEmail"
+              class="form-control "
+              placeholder="Enter Your Email"
+              type="email"
+            />
+          </div>
+
+          <div class="col-md-6">
+            <input
+              id="contactPhone"
+              class="form-control "
+              placeholder="Enter Your Phone"
+              type="="
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              id="contactAge"
+              class="form-control "
+              placeholder="Enter Your Age"
+              type="number"
+            />
+          </div>
+
+          <div class="col-md-6">
+            <input
+              id="contactPassword"
+              class="form-control "
+              placeholder="Enter Your Password"
+              type="password"
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              id="contactRePassword"
+              class="form-control "
+              placeholder="Repassword"
+              type="password"
+            />
+          </div>
+          <p id="contactError" class="text-danger mt-2 d-none">Please Fill All Fields Correctly.</p>
+        </div>
+        <button
+          id="submitBtn"
+          class="btn btn-outline-danger px-2 mt-3 col-1 disabled"
+        >
+          Submit
+        </button>
+
+        <div class="row" id="contactContainer"></div>
+      </div>
+    </section>
+
+    <!-- meal details section -->
+    <section id="mealDetailsSection" class="d-none">
+      <div class="container py-4">
+        <div class="row" id="mealDetailsContainer">
+          <div class="spinner">
+            <div class="double-bounce1"></div>
+            <div class="double-bounce2"></div>
+          </div>
+          <ul id="ingredientsList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
